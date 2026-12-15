@@ -1,0 +1,11 @@
+# Compiled files
+temp_executable
+*.o
+*.out
+
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# VS Code
+.vscode/
